@@ -8,7 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0031-next-permutation) |
-| [0045-jump-game-ii](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0118-pascals-triangle) |
@@ -148,7 +148,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
-| [0045-jump-game-ii](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
@@ -341,7 +340,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0011-container-with-most-water) |
-| [0045-jump-game-ii](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0409-longest-palindrome](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0890-lemonade-change](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0890-lemonade-change) |
@@ -584,4 +582,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0046-permutations](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
