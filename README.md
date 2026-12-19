@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0048-rotate-image) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0326-power-of-three](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0394-decode-string](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0394-decode-string) |
 | [1013-fibonacci-number](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/1013-fibonacci-number) |
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [1670-design-front-middle-back-queue](https://github.com/iamadityakashyap911-svg/leetcode-solutions/tree/master/1670-design-front-middle-back-queue) |
